@@ -1,0 +1,26 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+.venv/
+venv/
+
+.vscode/
+.idea/
+
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# IDE
+.idea/
+
+models/*.pkl

@@ -1,0 +1,4 @@
+Model,Train RMSE,CV RMSE,CV RMSE Std,Best Parameters
+Decision Tree,2238.7133306233254,2999.0558798169714,36.43412903957401,"{'model__max_depth': 40, 'model__min_samples_split': 20}"
+Gradient Boosting,4495.02506979662,4515.188103195468,22.894706343445545,"{'model__n_estimators': 300, 'model__max_depth': 3, 'model__learning_rate': 0.2}"
+Random Forest,1756.5748886704982,2788.223486710524,10.723753384275524,"{'model__n_estimators': 300, 'model__min_samples_split': 5, 'model__max_features': 'sqrt', 'model__max_depth': 40}"
